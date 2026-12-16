@@ -1,0 +1,27 @@
+name: publish cv
+
+on:
+  push:
+    branches: main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    # macOS runner for the Helvetica font used by the typst PDF
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      # standalone typst for scripts/bold_bib_names.py (calls `typst compile`)
+      - uses: typst-community/setup-typst@v5
+
+      - uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
