@@ -40,9 +40,12 @@ David Center for Ocean Innovation, MS\#61, Woods Hole Oceanographic Institution,
 ## Professional Experience
 
 **Mar 2026 – Present** Woods Hole Oceanographic Institution — *OOI*
-: Pre- and Post-deployment tank testing of sensors including deployment, recovery, discrete sampling and analysis of pH and DIC. Wrote data reduction package for processing and correction of temp, salinity, pH and DIC data.
+: Discrete ocean chemistry and instrumentation for the Ocean Observatories Initiative. Pre- and post-deployment tank testing of sensors including deployment, recovery, discrete sampling and analysis of pH and DIC. Wrote data reduction package for processing and correction of temp, salinity, pH and DIC data.
 
-**Jan 2023 – Present** Woods Hole Oceanographic Institution — *Machine Lab*
+**Sep 2026 – Present** Woods Hole Oceanographic Institution — *Physical Oceanography*
+: Reorganization and modernization of a 300TB local climate model output store. Catalogging, data vocabulary, automated updates, and comprehensive static website.
+
+**Jan 2023 – Oct 2026** Woods Hole Oceanographic Institution — *Machine Lab*
 : Microcontroller coding, deployment, and troubleshooting of quadrupole mass spectrometer and acoustic Doppler velocimeter based sensors and platforms. Development of platform telemetry systems. Data pipelines for reductions of Gb–Tb sized datasets.
 
 **Nov 2021 – Present** Woods Hole Oceanographic Institution — *NES-LTER Cruises*
