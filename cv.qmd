@@ -101,6 +101,7 @@ David Center for Ocean Innovation, MS\#61, Woods Hole Oceanographic Institution,
 ## Teaching
 
 - **2026** Helper for IS-sponsored Agentic Coding Workshop, WHOI.
+- **2026** Helper for Intermediate Python workshop, WHOI.
 - **2023 – present** Organize and help teach two-day Carpentries courses using R, Python, git/GitHub, and shell.
 - **2021** Lead instructor for Data Management with SQL. Database skills course for WHOI technical staff.
 - **2020** Lead instructor for Reproducible Data Science with R and Git, Software Carpentry course for WHOI technical staff.
